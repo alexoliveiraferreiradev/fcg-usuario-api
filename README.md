@@ -38,7 +38,6 @@ A publicação passa pelo **Outbox Transacional** do MassTransit (tabelas no SQL
 Para facilitar a avaliação das funcionalidades administrativas (CRUD completo) protegidas pelas rotas com perfil *Administrador*, utilize o usuário pré-configurado da inicialização do banco:
 
 *   **E-mail:** `admin@fiapcloudgames.com.br`
-*   **Senha:** `SenhaAdmin@123`
 
 > [!TIP]
 > Realize o login no endpoint `/api/User/login` pelo Swagger para obter o Token JWT. Em seguida, utilize o botão **Authorize** (cadeado) para injetar o header de autorização nas chamadas que exigem perfil de Admin.
